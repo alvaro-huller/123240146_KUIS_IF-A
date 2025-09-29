@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <style>
+        body{
+            margin: 0;
+        }
+        .containerForm{
+            display:block;
+            max-width: 50%;
+            margin-left: 360px;
+            margin-top: 70px;
+            padding: 5 10;
+            background-color: antiquewhite;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px #272525;
+        }
+        .titleForm{
+            font-size: 25px;
+            text-align: center;
+        }
+        .form{
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            margin-left: 20px;
+            margin-right: 20px;
+        }
+        .formLabel{
+            width: 40%;
+        }
+        .form input, .form select, .form textarea{
+            width: 100%;
+            padding: 0 10px;
+            border: 1px solid black;
+            border-radius: 5px;
+        }
+        .form input:focus, .form select:focus, .form textarea:focus{
+            border-color: #272525;
+            outline: none;
+        }
+        #formButton{
+            margin-left: 370px;
+        }
+    </style>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="lNav">
+            <p>KONSPIRAL</p>
+            <div class="navigasi">
+                <p>HOME</p>
+                <p>BERITA</p>
+                <p>KONTAK</p>
+            </div>
+        </div>
+        <div class="rNav">
+            <button id="daftar">DAFTAR</button>
+        </div>
+    </div>
+    <!-- /NAVBAR -->
+    <!-- FORM -->
+    <div class="containerForm">
+        <div class="titleForm">PENDAFTARAN KOMUNITAS</div>
+        <form action="#" method="post" id="form">
+            <div class="form">
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama" name="nama" placeholder="Masukkan Nama Anda" required>
+            </div>
+            <div class="form">
+                <label for="tglLahir">Tanggal Lahir</label>
+                <input type="date" id="tglLahir" name="tglLahir" required>
+            </div>
+            <div class="form">
+                <label for="umur">Kelompok Umur</label>
+                <select name="umur" id="umur" required>
+                    <option value="remaja">13-22</option>
+                    <option value="dewasa">23-55</option>
+                    <option value="lansia">56-100</option>
+                </select>
+            </div>
+            <div class="form">
+                <label for="">Jenis Kelamin</label>
+                <div class="radioGroup">
+                    <input type="radio" id="pria" name="pria" value="pria" >
+                    <label for="pria">Pria</label>
+                    <input type="radio" id="wanita" name="wanita" value="wanita">
+                    <label for="wanita">Wanita</label>
+                </div>
+            </div>
+            <div class="form">
+                <label for="email">Email</label>
+                <input type="email" id="Email" name="Email" placeholder="nama@gmail.com" required>
+            </div>
+            <div class="form">
+                <label for="">Asal Daerah</label>
+                <input type="text" id="asal" name="asal" placeholder="Asal Daerah" required>
+            </div>
+            <div class="form">
+                <label for="">Alasan Bergabung</label>
+                <textarea name="alasan" id="alasan" rows="4"></textarea>
+            </div>
+            <button id="formButton">KIRIM PENDAFTARAN</button>
+        </form>
+    </div>
+    <!-- /FORM -->
+
+    <script>
+        const kirim = document.getElementById("form")
+        kirim.addEventListener('submit', (event) => {
+            event.preventDefault();
+            alert("Terima Kasih, Anda akan menerima update berita konspirasi terbaru.");
+            window.location.href= "./index.html";
+        });
+    </script>
+</body>
+</html>

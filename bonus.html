@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <style>
+        body{
+            margin: 0;
+            background-color: lightgray;
+        }
+        .container{
+            display: flex;
+            flex-direction: column;
+            margin-left: 5px;
+            text-align: center;
+        }
+        img{
+            max-width: 700px;
+            max-height: 500px;
+            margin-left: 550px;
+        }
+        button{
+            background-color: rgb(23, 144, 243);
+            color: white;
+            max-width: 200px;
+            margin-left: 800px;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="lNav">
+            <p>KONSPIRAL</p>
+            <div class="navigasi">
+                <p>HOME</p>
+                <p>BERITA</p>
+                <p>KONTAK</p>
+            </div>
+        </div>
+        <div class="rNav">
+            <button id="daftar">DAFTAR</button>
+        </div>
+    </div>
+    <!-- /NAVBAR -->
+
+    <div class="container">
+        <h1>BONUS</h1>
+        <p>Image Effects</p>
+        <img id="image" src="https://www.hipwee.com/wp-content/uploads/2018/11/hipwee-ffff.jpg" alt="">
+        <button id="button">Rotate</button>
+    </div>
+
+    <script>
+        const rotasi = document.getElementById("button");
+        const image = document.getElementById("image")
+        let rotate = 0;
+        rotasi.addEventListener('click', (event) => {
+            rotate += 45;
+            image.style.transform = `rotate(${rotate}deg)`
+        })
+    </script>
+</body>
+</html>
